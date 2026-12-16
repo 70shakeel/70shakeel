@@ -82,7 +82,7 @@ Developed an automation workflow to check and verify DIN/ISO requirements for sa
 
 ### Working Student | Jäger Gummi und Kunststoff GmbH
 
-**October 2026 – Transition to Full-time**
+**October 2025 – Transition to Full-time**
 
 - Worked on business process automation and AI-driven solutions.
 - Developed workflows using Microsoft Power Automate.
@@ -171,11 +171,16 @@ Developed an automation workflow to check and verify DIN/ISO requirements for sa
 
 ## GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=70shakeel&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=70shakeel\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=70shakeel&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=70shakeel\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" height="165" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=70shakeel&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=70shakeel&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" alt="Top languages" />
+</p>
 
 ## GitHub Contribution Streak
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=70shakeel&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=70shakeel\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=70shakeel&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
 
 ---
 
@@ -212,14 +217,14 @@ COMSATS University, Pakistan
 
 ## Connect
 
-- **Portfolio:** [https://shakeel-ai-portfolio.vercel.app/](https://shakeel-ai-portfolio.vercel.app/)
-- **LinkedIn:** [https://linkedin.com/in/shkeel](https://linkedin.com/in/shkeel)
-- **GitHub:** [https://github.com/70shakeel](https://github.com/70shakeel)
-- **X:** [https://twitter.com/shakeel_70](https://twitter.com/shakeel_70)
+- **Portfolio:** [shakeel-ai-portfolio.vercel.app](https://shakeel-ai-portfolio.vercel.app/)
+- **LinkedIn:** [linkedin.com/in/shkeel](https://linkedin.com/in/shkeel)
+- **GitHub:** [github.com/70shakeel](https://github.com/70shakeel)
+- **X:** [@shakeel_70](https://twitter.com/shakeel_70)
 - **Email:** [70shakeel@gmail.com](mailto:70shakeel@gmail.com)
 
 ---
 
-\<p align="center">
-&#x20; \<i>Engineering intelligent systems and building software that solves real-world business problems.\</i>
-\</p>
+<p align="center">
+  <i>Engineering intelligent systems and building software that solves real-world business problems.</i>
+</p>
